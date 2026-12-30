@@ -1,3 +1,3 @@
-function findRoutes(word) {
-  return TOURS;
+﻿function findRoutes(word) {
+  return TOURS.filter(t => t.name.includes(word));
 }
