@@ -1,0 +1,58 @@
+:root{--ink:#1d2421;--gold:#a8854f;--paper:#f7f5f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans",sans-serif;font-weight:300;background:var(--paper);color:var(--ink)}
+h1,h2,h3,strong{font-family:"Cormorant Garamond",serif;font-weight:500}
+header{min-height:92vh;display:flex;flex-direction:column;color:#fff;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920") center/cover,#33423c}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 5vw;border-bottom:1px solid rgba(255,255,255,.35)}
+.top strong{font-size:1.8rem}
+header a{color:#fff;text-decoration:none}
+.hero{margin:auto;text-align:center;padding:40px 20px}
+h1{font-size:clamp(2.8rem,7vw,5.5rem);margin:0;line-height:1.05}
+.hero a{display:inline-block;margin-top:24px;padding:14px 44px;border:1px solid #fff}
+.hero a:hover{background:#fff;color:var(--ink)}
+main{max-width:1140px;margin:auto;padding:72px 20px}
+h2{font-size:2.6rem;text-align:center;margin:0 0 12px}
+#stats,nav{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+nav{gap:8px;margin-top:24px}
+button{font:inherit;padding:10px 20px;border:1px solid var(--gold);background:none;color:var(--ink);cursor:pointer}
+button.active,.room button,dialog button[value=ok]{background:var(--ink);border-color:var(--ink);color:#fff}
+#message{text-align:center;min-height:1.5em;font-weight:600}
+#rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:40px 28px;margin-bottom:72px}
+.room{background:#fff;text-align:center;padding-bottom:24px}
+.room::before{content:"";display:block;height:240px;background:url("https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800") center/cover,#c9c2b4}
+.room[data-type="Жайлы"]::before{background-image:url("https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800")}
+.room[data-type="Люкс"]::before,.room[data-type="Отбасылық"]::before{background-image:url("https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800")}
+.room h3{font-size:2rem;margin:16px 0 0}
+.room.busy::before{filter:grayscale(1)}
+#history{max-width:600px;margin:auto}
+footer{background:var(--ink);color:#fff;text-align:center;padding:32px}
+input{display:block;width:100%;padding:10px;margin:4px 0 16px;font:inherit}
+dialog{border:0;padding:32px;width:min(380px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+/* full-site */
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 5vw;background:var(--ink);color:#fff}
+.bar strong{font-size:1.7rem}
+.bar nav{margin:0;gap:20px;align-items:center}
+.bar a{color:#fff;text-decoration:none}
+.hero{min-height:75vh;margin:0;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920") center/cover,#33423c}
+.wrap{max-width:1140px;margin:auto;padding:56px 20px}
+.wrap.grid,.wrap .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:start;margin-bottom:48px}
+.box{background:#fff;padding:24px}
+.btn{display:inline-block;padding:10px 24px;border:1px solid var(--gold);color:inherit;text-decoration:none}
+.room::before,.room.busy::before{display:none}
+.room img{width:100%;height:230px;object-fit:cover}
+.detail img{width:100%;max-height:480px;object-fit:cover}
+textarea{display:block;width:100%;min-height:90px;font:inherit;margin-bottom:12px}
+/* details */
+.stat{text-align:center}.stat b{display:block;font:500 2.4rem "Cormorant Garamond",serif;color:var(--gold)}
+.auth{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));min-height:75vh}
+.auth .side{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;padding:32px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.5)),url("https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200") center/cover,#33423c}
+.auth form{align-self:center;justify-self:center;width:min(400px,92%);margin:32px 0}
+.auth button{width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}.chips li{background:#fff;border:1px solid var(--gold);padding:8px 16px}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.tabs .on{background:var(--ink);color:#fff}
+details{margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:32px}th,td{padding:12px;border-bottom:1px solid #ddd;text-align:left}
+.narrow{max-width:420px}
+footer a{color:var(--gold);margin:0 8px}
